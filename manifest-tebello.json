@@ -2,7 +2,7 @@
   "name": "Tebello Khala — House of Khala",
   "short_name": "Tebello Khala",
   "description": "Digital business card",
-  "start_url": "/tebello",
+  "start_url": "/cards/tebello",
   "scope": "/",
   "display": "standalone",
   "background_color": "#F8F6F2",
